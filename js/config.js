@@ -9,4 +9,4 @@
  * Ejemplo, cuando esté lista:
  * const LA_MELODIA_KINDLE_URL = "https://www.amazon.com/dp/XXXXXXXXXX";
  */
-const LA_MELODIA_KINDLE_URL = "";
+const LA_MELODIA_KINDLE_URL = "https://www.amazon.com/dp/B0HY93VL6Q";
