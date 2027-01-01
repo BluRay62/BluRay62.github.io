@@ -46,6 +46,7 @@
       {
         "@type": "Person",
         "name": "Orlando Fernández",
+        "image": "https://alnilamlibros.com/assets/images/orlando-retrato-926.jpg",
         "jobTitle": "Escritor",
         "url": "https://alnilamlibros.com/#orlando",
         "sameAs": [
@@ -171,7 +172,10 @@
               <a class="btn btn-ghost" href="#muestras">Leer muestras gratis</a>
             </div>
             <div class="signature">
-              <span class="avatar" aria-hidden="true">Foto del autor</span>
+              <picture class="avatar">
+                <source type="image/webp" srcset="assets/images/orlando-avatar-160.webp 160w, assets/images/orlando-avatar-320.webp 320w" sizes="64px">
+                <img src="assets/images/orlando-avatar-320.jpg" srcset="assets/images/orlando-avatar-160.jpg 160w, assets/images/orlando-avatar-320.jpg 320w" sizes="64px" alt="Orlando Fernández" width="160" height="160" decoding="async">
+              </picture>
               <span><strong>Orlando Fernández</strong>Escritor de raíces cubanas</span>
             </div>
           </div>
@@ -305,8 +309,10 @@
     <section class="section autor" id="orlando" aria-labelledby="orlando-titulo">
       <div class="wrap autor-grid">
         <figure class="autor-photo reveal">
-          <img src="assets/images/writing.webp" alt="Pluma escribiendo sobre un cuaderno abierto" width="1200" height="901" loading="lazy" decoding="async">
-          <figcaption class="photo-slot"><strong>Espacio para la foto de Orlando</strong>Aquí irá una foto real del autor.</figcaption>
+          <picture>
+            <source type="image/webp" srcset="assets/images/orlando-retrato-600.webp 600w, assets/images/orlando-retrato-926.webp 926w" sizes="(min-width: 961px) 460px, (min-width: 500px) 460px, calc(100vw - 32px)">
+            <img src="assets/images/orlando-retrato-600.jpg" srcset="assets/images/orlando-retrato-600.jpg 600w, assets/images/orlando-retrato-926.jpg 926w" sizes="(min-width: 961px) 460px, (min-width: 500px) 460px, calc(100vw - 32px)" alt="Orlando Fernández" width="600" height="750" loading="lazy" decoding="async">
+          </picture>
         </figure>
         <div class="autor-copy reveal">
           <p class="eyebrow">Sobre el autor</p>
